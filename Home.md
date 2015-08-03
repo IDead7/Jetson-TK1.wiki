@@ -5,3 +5,7 @@
 
 Mas info sobre el consumo (desactivar HDMI?)
 > http://elinux.org/Jetson/Jetson_TK1_Power
+
+Ver si encuentro algo semejante a esto
+> https://www.pololu.com/product/1950
+![tornillo](https://a.pololu-files.com/picture/0J2794.1200.jpg?223f0e5814a51528b0deaa179e7b4c19)
