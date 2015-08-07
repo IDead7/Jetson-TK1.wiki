@@ -2,6 +2,7 @@
 
 Sitios importantes
 > http://elinux.org/Jetson_TK1
+
 > https://developer.nvidia.com/get-started-jetson
 
 15W por consumo maximo + 2W por Red * 4 placas = 68W en total
@@ -15,4 +16,6 @@ Para armar una torta con esta web
 
 Para lo del servidor NFS (español)
 > http://tecnoloxiaxa.blogspot.com/2008/11/carpetas-compartidas-en-ubuntu-instalar.html
+
+> http://somebooks.es/?p=5598&page=6
 
