@@ -16,3 +16,7 @@ Ver si encuentro algo semejante a esto
 
 Idea Kit Cluster
 > Router, arriba los transformadores en vertical y arriba las placas
+
+Para armar una torta con esta web
+> http://www.rpi.uroboros.es/cluster.html#1
+
