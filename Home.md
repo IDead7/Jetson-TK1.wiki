@@ -10,13 +10,9 @@ Sitios importantes
 Mas info sobre el consumo (desactivar HDMI?)
 > http://elinux.org/Jetson/Jetson_TK1_Power
 
-Ver si encuentro algo semejante a esto
-> https://www.pololu.com/product/1950
-![tornillo](https://a.pololu-files.com/picture/0J2794.1200.jpg?223f0e5814a51528b0deaa179e7b4c19)
-
-Idea Kit Cluster
-> Router, arriba los transformadores en vertical y arriba las placas
-
 Para armar una torta con esta web
 > http://www.rpi.uroboros.es/cluster.html#1
+
+Para lo del servidor NFS (español)
+> http://tecnoloxiaxa.blogspot.com/2008/11/carpetas-compartidas-en-ubuntu-instalar.html
 
