@@ -19,3 +19,5 @@ Para lo del servidor NFS (español)
 
 > http://somebooks.es/?p=5598&page=6
 
+Interfaz de red virtual (como podia vivir sin esto jajaja)
+>http://toquecanela.blogspot.com/2013/02/configurando-interfaces-de-red.html
