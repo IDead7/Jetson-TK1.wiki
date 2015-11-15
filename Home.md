@@ -39,3 +39,10 @@ Para lo del servidor NFS (español)
 
 Interfaz de red virtual
 >http://toquecanela.blogspot.com/2013/02/configurando-interfaces-de-red.html
+
+Cluster ya hechos
+> http://blogs.nvidia.com/blog/2015/10/09/supercomputing-camp/
+
+> https://plus.google.com/110934278970070072484/posts/WvMzqweiaM1
+
+> https://devtalk.nvidia.com/default/topic/761234/#4274666
