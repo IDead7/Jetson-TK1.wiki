@@ -20,6 +20,11 @@ Android L for Tegra
 Custom Kernel basado en L4T
 > https://devtalk.nvidia.com/default/topic/766303/embedded-systems/-customkernel-the-grinch-19-3-8-for-jetson-tk1-developed/1
 
+Cuestion de Kernels
+> http://elinux.org/Tegra/Boards/NVIDIA_Jetson_TK1
+
+> http://elinux.org/Tegra/Mainline_SW/Linux_kernel
+
 Mas más
 > https://devtalk.nvidia.com/default/topic/793798/embedded-systems/some-jetson-web-links/
 
